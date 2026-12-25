@@ -1,0 +1,7 @@
+Phoenix ROM Project 2.0
+Copyright (c) 2026 André Horstmann
+Original project code is provided under the MIT License; see LICENSE.
+The Unscii 8 normal font retains its upstream public-domain/CC0 notice;
+see THIRD_PARTY_NOTICES.md and firmware/resources/unscii-8-NOTICE.txt.
+The MIT grant does not relicense third-party assets or the external Sweet16
+emulator used by optional integration tests.

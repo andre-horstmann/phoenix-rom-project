@@ -1,0 +1,21 @@
+{
+  "project": "Phoenix ROM Project",
+  "version": "2.0",
+  "suite": "Sweet16 firmware integration",
+  "sweet16_commit": "bec9242d781201e1be3e6075a94e8bb8e677082a",
+  "rom_sha256": "20d2a941c40496013be21f8d574b0e3d3cbc1836a0ff3632b69d02585942fe97",
+  "ram_kib": [
+    512,
+    8192
+  ],
+  "result": "passed",
+  "platform": "Darwin arm64",
+  "successful_test_output_lines": 98,
+  "portable_build": "passed; image byte-identical to bundled release",
+  "generated_artifacts": "passed",
+  "guest_assembly": "passed; assembled separately and applicable programs executed by the integration suite",
+  "source_archive_rebuild": "passed; independent build/check/guest assembly/repackaging without Git metadata",
+  "github_actions": "configured; not yet run on a hosted repository",
+  "runtime_application_tests": "bounded observations listed in COMPATIBILITY.md; no private disk identifiers or scripted game layouts distributed",
+  "independent_regressions": "FP816, QuickDraw contracts, silent sound streaming and synthetic Toolbox bridges; no private disk required"
+}

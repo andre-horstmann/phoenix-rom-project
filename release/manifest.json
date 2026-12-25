@@ -1,0 +1,20 @@
+{
+  "project": "Phoenix ROM Project",
+  "version": "2.0",
+  "file": "Sweet16PhoenixROM01.bin",
+  "size": 131072,
+  "sha256": "20d2a941c40496013be21f8d574b0e3d3cbc1836a0ff3632b69d02585942fe97",
+  "loader_signature": "Sweet16 Phoenix ROM01 v1",
+  "signature_offset": 4,
+  "banks": [
+    "FE",
+    "FF"
+  ],
+  "toolchain": {
+    "project": "cc65",
+    "source_package": "2.19",
+    "ca65_version": "ca65 V2.18 - N/A",
+    "ld65_version": "ld65 V2.18 - N/A"
+  },
+  "copyright_holder": "André Horstmann"
+}
